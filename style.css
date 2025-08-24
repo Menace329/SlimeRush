@@ -1,0 +1,49 @@
+html, body {
+  margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0a0a0e;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  color: #eee;
+}
+
+#game { display: block; width: 100vw; height: 100vh; touch-action: none; }
+
+#ui { position: absolute; inset: 0; pointer-events: none; }
+#logo {
+  position: absolute; top: 24px; left: 24px; font-weight: 800; letter-spacing: 2px;
+  font-size: 24px; opacity: 0.85;
+}
+#menu {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  display: flex; gap: 8px; pointer-events: all;
+}
+#menu input {
+  padding: 10px 12px; border-radius: 8px; border: 1px solid #2c2c36; background: #13131a; color: #eee;
+}
+#menu button {
+  padding: 10px 14px; border-radius: 8px; border: none; background: #4d7cff; color: white; font-weight: 700;
+  cursor: pointer;
+}
+#menu button:hover { filter: brightness(1.1); }
+
+.hidden { display: none; }
+
+#leaderboard {
+  position: absolute; top: 20px; right: 20px; background: rgba(0,0,0,0.35);
+  padding: 10px 12px; border-radius: 12px; min-width: 160px; font-size: 14px;
+}
+#leaderboard h3 { margin: 0 0 6px 0; font-size: 14px; opacity: 0.8; }
+
+#stats {
+  position: absolute; bottom: 20px; left: 20px; background: rgba(0,0,0,0.35);
+  padding: 10px 12px; border-radius: 12px; font-size: 13px;
+}
+
+#mobileStick { position: absolute; bottom: 24px; left: 24px; width: 160px; height: 160px; pointer-events: all; }
+#stickBase { position: absolute; width: 120px; height: 120px; border-radius: 60px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); top: 20px; left: 20px; }
+#stickDot { position: absolute; width: 36px; height: 36px; border-radius: 18px; background: rgba(255,255,255,0.25); top: 62px; left: 62px; transition: transform 0.02s linear; }
+
+#mobileButtons { position: absolute; bottom: 40px; right: 24px; display: flex; gap: 10px; pointer-events: all; }
+#mobileButtons button {
+  padding: 12px 14px; border-radius: 12px; border: none; background: rgba(255,255,255,0.12);
+  color: #fff; font-weight: 700; font-size: 14px;
+}
+#mobileButtons button:active { filter: brightness(1.2); }

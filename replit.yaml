@@ -1,0 +1,5 @@
+run: ["sh", "-c", "npm install && npm start"]
+entrypoint: "server/server.js"
+language: "nodejs"
+env:
+  PORT: 3000
